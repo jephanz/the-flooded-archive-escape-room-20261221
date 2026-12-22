@@ -1,6 +1,8 @@
 # The Flooded Archive — 7 Rooms, 42 Locks, 1 Rising Tide
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--escape--room--game--20261221--1600-d9a441)](https://make.fun/bounty/best-escape-room-game-20261221-1600)
+[![make.fun · best-escape-room-game-20261221-1600](https://make.fun/badge/best-escape-room-game-20261221-1600.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![rank](https://make.fun/badge/best-escape-room-game-20261221-1600/jephanz/the-flooded-archive-escape-room-20261221/rank.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
+[![reward](https://make.fun/badge/best-escape-room-game-20261221-1600/jephanz/the-flooded-archive-escape-room-20261221/reward.svg)](https://make.fun/bounty/best-escape-room-game-20261221-1600?utm_source=github&utm_medium=readme&utm_campaign=best-escape-room-game-20261221-1600)
 
 A complete point-and-click escape room in the browser. Storm tide, 11:12 pm:
 the tidal archive door slams shut behind **Sinta**, the night archivist.
