@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Flooded Archive — 7 Rooms, 42 Locks, 1 Rising Tide</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="hud">
+  <div id="brand">
+    <div id="title">THE FLOODED ARCHIVE</div>
+    <div id="subtitle">7 Rooms · 42 Locks · 1 Rising Tide</div>
+  </div>
+  <div id="roomBadge"><span id="roomName">Room 1 — Catalog Room</span><span id="roomDots"></span></div>
+  <div id="stats">
+    <span class="stat" id="waterStat" title="Flood water level">🌊 <b id="waterVal">ankles</b></span>
+    <span class="stat" title="Lost manuscripts found">📜 <b id="msVal">0/9</b></span>
+    <span class="stat" title="Score">⭐ <b id="scoreVal">1000</b></span>
+    <span class="stat" title="Time">⏱ <b id="timeVal">00:00</b></span>
+    <button id="hintBtn" title="Hint (H) — costs score, never locks you out">💡 Hint</button>
+    <button id="muteBtn" title="Sound on/off (M)">🔊</button>
+    <button id="restartBtn" title="Restart the escape">↻</button>
+  </div>
+</header>
+<main id="stage">
+  <section id="sceneWrap">
+    <div id="scene"></div>
+    <div id="objective"><span id="objectiveLabel">OBJECTIVE</span><span id="objectiveText"></span></div>
+  </section>
+  <aside id="side">
+    <div id="inventoryBox">
+      <div class="panelTitle">🎒 INVENTORY <span id="invHint">click an item, then click where to use it · keys 1–9</span></div>
+      <div id="inventory"></div>
+      <div id="selectedLine">Nothing selected — click a glowing ring in the room.</div>
+    </div>
+    <div id="consoleBox">
+      <div class="panelTitle" id="consoleTitle">🔒 LOCK CONSOLE</div>
+      <div id="consoleBody"></div>
+    </div>
+    <div id="logBox">
+      <div class="panelTitle">🖋 SINTA'S NOTEBOOK</div>
+      <div id="log"></div>
+    </div>
+  </aside>
+</main>
+<footer id="foot">
+  <span>🖱 Click the brass rings · every code is clued somewhere in the room — no blind guessing</span>
+  <span id="clueStrip"></span>
+</footer>
+<div id="ending" hidden></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
